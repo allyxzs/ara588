@@ -1,0 +1,18 @@
+[package]
+name = "ara588"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 588 · Ciclismo — treinos, rotas, manutenção da bike e eventos (família ARA 5xx)"
+license = "MIT"
+
+[lib]
+name = "ara588"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara588"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false

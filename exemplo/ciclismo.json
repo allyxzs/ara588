@@ -1,0 +1,159 @@
+{
+  "hoje": "2026-12-15",
+  "km_atual": 4250.0,
+  "treinos": [
+    {
+      "data": "2026-11-10",
+      "rota": "Circuito do Parque",
+      "tipo": "estrada",
+      "distancia_km": 32.5,
+      "duracao_min": 78,
+      "elevacao_m": 210
+    },
+    {
+      "data": "2026-11-15",
+      "rota": "Serra Leve",
+      "tipo": "subida",
+      "distancia_km": 48.0,
+      "duracao_min": 128,
+      "elevacao_m": 640
+    },
+    {
+      "data": "2026-11-19",
+      "rota": "Circuito do Parque",
+      "tipo": "intervalado",
+      "distancia_km": 24.0,
+      "duracao_min": 52,
+      "elevacao_m": 120
+    },
+    {
+      "data": "2026-11-24",
+      "rota": "Longão do Rio",
+      "tipo": "longão",
+      "distancia_km": 72.4,
+      "duracao_min": 176,
+      "elevacao_m": 480
+    },
+    {
+      "data": "2026-11-29",
+      "rota": "Circuito do Parque",
+      "tipo": "estrada",
+      "distancia_km": 33.0,
+      "duracao_min": 76,
+      "elevacao_m": 215
+    },
+    {
+      "data": "2026-12-03",
+      "rota": "Trilha do Cascalho",
+      "tipo": "gravel",
+      "distancia_km": 41.6,
+      "duracao_min": 118,
+      "elevacao_m": 520
+    },
+    {
+      "data": "2026-12-09",
+      "rota": "Circuito do Parque",
+      "tipo": "intervalado",
+      "distancia_km": 25.2,
+      "duracao_min": 54,
+      "elevacao_m": 130
+    },
+    {
+      "data": "2026-12-13",
+      "rota": "Longão do Rio",
+      "tipo": "longão",
+      "distancia_km": 78.0,
+      "duracao_min": 185,
+      "elevacao_m": 505
+    }
+  ],
+  "rotas": [
+    {
+      "nome": "Circuito do Parque",
+      "distancia_km": 33.0,
+      "elevacao_m": 215,
+      "superficie": "asfalto"
+    },
+    {
+      "nome": "Serra Leve",
+      "distancia_km": 48.0,
+      "elevacao_m": 640,
+      "superficie": "asfalto"
+    },
+    {
+      "nome": "Longão do Rio",
+      "distancia_km": 78.0,
+      "elevacao_m": 505,
+      "superficie": "asfalto"
+    },
+    {
+      "nome": "Trilha do Cascalho",
+      "distancia_km": 41.6,
+      "elevacao_m": 520,
+      "superficie": "cascalho"
+    },
+    {
+      "nome": "Rampa do Mirante",
+      "distancia_km": 18.0,
+      "elevacao_m": 360,
+      "superficie": "asfalto"
+    }
+  ],
+  "manutencao": [
+    {
+      "item": "trocar a corrente",
+      "ultimo_km": 3700.0,
+      "intervalo_km": 500.0
+    },
+    {
+      "item": "revisar os pneus",
+      "ultimo_km": 4000.0,
+      "intervalo_km": 300.0
+    },
+    {
+      "item": "lubrificar a corrente",
+      "ultimo_km": 4150.0,
+      "intervalo_km": 200.0
+    },
+    {
+      "item": "pastilhas de freio",
+      "ultimo_km": 3800.0,
+      "intervalo_km": 1000.0
+    },
+    {
+      "item": "revisão geral",
+      "ultimo_km": 3000.0,
+      "intervalo_km": 2000.0
+    }
+  ],
+  "eventos": [
+    {
+      "nome": "Prova da Cidade",
+      "data": "2026-11-30",
+      "distancia_km": 60.0,
+      "local": "Centro",
+      "inscrito": true
+    },
+    {
+      "nome": "Pedal Beneficente de Natal",
+      "data": "2026-12-20",
+      "distancia_km": 40.0,
+      "local": "Parque Central",
+      "inscrito": true
+    },
+    {
+      "nome": "Gran Fondo da Serra",
+      "data": "2027-01-17",
+      "distancia_km": 110.0,
+      "local": "Serra Verde",
+      "inscrito": true
+    },
+    {
+      "nome": "Audax 200",
+      "data": "2027-02-07",
+      "distancia_km": 200.0,
+      "local": "Estrada do Rio",
+      "inscrito": false
+    }
+  ]
+}
